@@ -1,7 +1,7 @@
 @PluginSubGroup(
     title = "Expo",
-    description = "Tasks for sending push notifications to React Native and mobile apps via Expo Push Service.",
-    categories = PluginSubGroup.PluginCategory.CLOUD
+    description = "This sub-group of plugins contains tasks for sending mobile push notifications via Expo Push Service.",
+    categories = { PluginSubGroup.PluginCategory.ALERTING }
 )
 package io.kestra.plugin.expo;
 
